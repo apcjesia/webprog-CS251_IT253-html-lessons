@@ -3,24 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/rwd.css?version=0.2">
   <title>John Patrick Sia | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/rwd.css?version=0.3">
 </head>
 <body>
-//start here
-<div class = "dumating">
-  <h1>Dumaan si Teph</h1>
-  <p>My name is Stephaniejen M. Topinio</p>
-</div>
 
 <div class="grid-container">
 
-  <div class="header">
-    <h1>John Patrick Sia</h1>
-    <p>Computer Science Student &bull; Eagle Scout</p>
-  </div>
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <span class="badge">Personal Profile</span>
+        <h1>John Patrick Sia</h1>
+        <p class="subtitle">Computer Science Student • Eagle Scout • Digital Literacy Advocate</p>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle dark and light theme">Dark Mode</button>
+    </div>
+  </header>
 
-  <div class="menu">
+  <nav class="menu" aria-label="Primary Navigation">
     <ul>
       <li><a href="#about">About Me</a></li>
       <li><a href="#education">Education</a></li>
@@ -28,10 +32,12 @@
       <li><a href="#experience">IT Experience</a></li>
       <li><a href="#hobbies">Hobbies</a></li>
       <li><a href="#gallery">Picture Gallery</a></li>
+      <li><a href="#guestbook">Survey & Guestbook</a></li>
+      <li><a href="#resources">Resources</a></li>
     </ul>
-  </div>
+  </nav>
 
-  <div class="content">
+  <main class="content">
     <section id="about" class="card">
       <h2>About Me</h2>
       <p>
@@ -44,39 +50,74 @@
 
     <section id="education" class="card">
       <h2>Education</h2>
-      <ul>
-        <li>Asia Pacific College &ndash; Current</li>
-        <li>Sen. Renato Compa&ntilde;ero Cayetano Memorial Science and Technology High School &ndash; SHS</li>
-        <li>Sen. Renato Compa&ntilde;ero Cayetano Memorial Science and Technology High School &ndash; JHS</li>
-        <li>Rizal Elementary School &ndash; Elementary</li>
-        <li>Immaculate Concepcion Academy &ndash; Elementary</li>
-        <li>Global Seed Science School &ndash; Elementary</li>
-      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Level</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>College</td>
+              <td>Asia Pacific College (BS in Computer Science)</td>
+              <td>Current</td>
+            </tr>
+            <tr>
+              <td>Senior High School</td>
+              <td>Sen. Renato Compañero Cayetano Memorial Science and Technology High School</td>
+              <td>Graduated</td>
+            </tr>
+            <tr>
+              <td>Junior High School</td>
+              <td>Sen. Renato Compañero Cayetano Memorial Science and Technology High School</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Elementary</td>
+              <td>Rizal Elementary School</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Elementary</td>
+              <td>Immaculate Concepcion Academy</td>
+              <td>Attended</td>
+            </tr>
+            <tr>
+              <td>Elementary</td>
+              <td>Global Seed Science School</td>
+              <td>Attended</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section id="achievements" class="card">
       <h2>Achievements</h2>
-      <ul>
+      <ul class="clean-list">
         <li>Eagle Scout Awardee</li>
         <li>Outstanding Boy Scout of the Year Award</li>
         <li>Leadership Awardee</li>
-        <li>Consistent with Honors &ndash; High School</li>
-        <li>Consistent with Honors &ndash; Elementary</li>
+        <li>Consistent with Honors – High School</li>
+        <li>Consistent with Honors – Elementary</li>
       </ul>
     </section>
 
     <section id="experience" class="card">
       <h2>IT Experience</h2>
-      <ul>
-        <li>Build with AI &ndash; PUP</li>
-        <li>Build with AI &ndash; APC</li>
+      <ul class="clean-list">
+        <li>Build with AI – PUP</li>
+        <li>Build with AI – APC</li>
         <li>Cursor Philippines Episode 2</li>
         <li>Notion Productivity Workshops</li>
       </ul>
     </section>
 
     <section id="hobbies" class="card">
-      <h2>Hobbies &amp; Interests</h2>
+      <h2>Hobbies & Interests</h2>
       <ul class="tag-list">
         <li>Scouting</li>
         <li>Camping</li>
@@ -92,36 +133,77 @@
 
     <section id="gallery" class="card">
       <h2>Picture Gallery</h2>
-      <div class="gallery">
-        <img src="https://scontent-mnl3-3.xx.fbcdn.net/v/t1.15752-9/870849251_2119942928884639_6416651642339931073_n.jpg?stp=dst-jpg_tt6&cstp=mx1366x2048&ctp=s1366x2048&_nc_cat=109&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGWYCM5ZE06abCMfcucerZ8IXJxCtgAEHwhcnEK2AAQfAIrdU1hX6PyMOM1o81WEGfcqJJQPn_I0XOI17WLtoxa&_nc_ohc=tKxxM0DBuPgQ7kNvwHJRBpC&_nc_oc=AdpIZ8ZstwJul5lHxBT4_ep53y0mIxIWRk7u9Qa50QRQu6qGzHORDwQK87ctyG5rDlaWCap15q0cWE8UubrI24bT&_nc_zt=23&_nc_ht=scontent-mnl3-3.xx&_nc_ss=7b2a8&oh=03_Q7cD6wHXfRNhWK6ileIxcqxo09oHbwjvgakTpeHHD5hwexckKw&oe=6B14B5B5" alt="John Patrick Sia photo 1">
-        <img src="https://scontent-mnl3-3.xx.fbcdn.net/v/t1.15752-9/825312048_1730639848004820_9006861511276240458_n.png?stp=dst-png&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeF6IZEHFILWnBZK8ynm9PdK4e8GvKnLFmLh7wa8qcsWYl3xRfYAnLZJuFMhqZZgCqi3kc1UWDQqmOWEwL80PxSK&_nc_ohc=d0zfaacAIGIQ7kNvwGA1Gl0&_nc_oc=AdojCauBoW_JiVppd2nytsBCzNK45FpPn-m9dDLh8cwv3CxF8FR_VmvPguecf7Aky_37Rba1fxsYT75_ffVOhoN6&_nc_zt=23&_nc_ht=scontent-mnl3-3.xx&_nc_ss=7b2a8&oh=03_Q7cD6wHtlAEbEoiZcS0NYIMWUOcDuihWhe1dSnIOsY2XaO-LWA&oe=6B14B494" alt="John Patrick Sia photo 2">
-        <img src="https://scontent-mnl1-1.xx.fbcdn.net/v/t1.15752-9/825311901_1740414483714783_3348317883305088551_n.png?stp=dst-png&cstp=mx1080x1350&ctp=s1080x1350&_nc_cat=111&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeG1CNdT_ZoPhuey9e_w-AgT6z2UWzgXc7jrPZRbOBdzuEpyXj0qy1Ucvdq7XBX7fnsjfVKlXJ9Awrzi-Tjhskim&_nc_ohc=ljLF1ZoHxSMQ7kNvwFJdUCM&_nc_oc=Adooqen6EqM90AEbkCBLSK4iry98FY34gpw_48fNnoMBHfY8osR36TK2pUXCK_1NSSQ8PulhGhG27p5WOwul_Phx&_nc_zt=23&_nc_ht=scontent-mnl1-1.xx&_nc_ss=7b2a8&oh=03_Q7cD6wHUrmZOm7uzNoxCKc84yXnf3rFgFk9D0_LU46QFjUunlw&oe=6B14BE78" alt="John Patrick Sia photo 3">
-      </div>
+      <p class="section-note">Powered by a Vue.js component. Click any photo to inspect it in the lightbox viewer.</p>
+      <div id="vue-gallery"></div>
     </section>
-  </div>
 
-  <div class="facts">
-    <h2>Quick Profile</h2>
-    <ul>
-      <li><strong>Course:</strong> BS in Computer Science</li>
-      <li><strong>School:</strong> Asia Pacific College</li>
-      <li><strong>Location:</strong> Taguig City</li>
-    </ul>
+    <section id="guestbook" class="card">
+      <h2>Visitor Survey & Guestbook</h2>
+      <p class="section-note">Rate the site and leave a quick message below (powered by a Vue.js component with local browser saving).</p>
+      <div id="vue-guestbook"></div>
+    </section>
 
-    <h2>Goals &amp; Dreams</h2>
-    <ul>
-      <li>Explore around the world</li>
-      <li>Try different foods across countries</li>
-      <li>Be financially stable</li>
-      <li>Experience different kinds of adventures in life</li>
-    </ul>
-  </div>
+    <section id="resources" class="card">
+      <h2>Resources & Credits</h2>
+      <ul class="resource-list">
+        <li>
+          <strong>Vue.js 3 Framework:</strong> Used for the interactive Picture Gallery and Guestbook components –
+          <a href="https://vuejs.org/" target="_blank" rel="noopener noreferrer">vuejs.org</a>
+        </li>
+        <li>
+          <strong>Google Fonts (Inter):</strong> Used for clean sans-serif typography –
+          <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener noreferrer">fonts.google.com</a>
+        </li>
+        <li>
+          <strong>MDN Web Docs:</strong> Reference for CSS Grid, CSS Custom Properties, and <code>localStorage</code> –
+          <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">developer.mozilla.org</a>
+        </li>
+        <li>
+          <strong>W3Schools:</strong> Reference for Responsive Web Design (RWD) Grid layout basics –
+          <a href="https://www.w3schools.com/css/css_rwd_intro.asp" target="_blank" rel="noopener noreferrer">w3schools.com</a>
+        </li>
+        <li>
+          <strong>W3C Markup & CSS Validators:</strong> Used to validate HTML5 and CSS3 compliance –
+          <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">HTML Validator</a> |
+          <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        </li>
+        <li>
+          <strong>AI Code Generation Assistance (Google Gemini):</strong> Assisted with layout refactoring, color palette, and Vue.js components –
+          <a href="PASTE_YOUR_GEMINI_SHARE_LINK_HERE" target="_blank" rel="noopener noreferrer">View AI Query & Response</a>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-  <div class="footer">
-    <p>&copy; 2026 John Patrick Sia &bull; Personal Profile Website</p>
-  </div>
+  <aside class="facts">
+    <div class="facts-block">
+      <h2>Quick Profile</h2>
+      <ul>
+        <li><strong>Course:</strong> BS in Computer Science</li>
+        <li><strong>School:</strong> Asia Pacific College</li>
+        <li><strong>Location:</strong> Taguig City</li>
+        <li><strong>Affiliation:</strong> Boy Scouts of the Philippines</li>
+      </ul>
+    </div>
+
+    <div class="facts-block">
+      <h2>Goals & Dreams</h2>
+      <ul>
+        <li>Explore around the world</li>
+        <li>Try different foods across countries</li>
+        <li>Be financially stable</li>
+        <li>Experience different kinds of adventures in life</li>
+      </ul>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <p>© 2026 John Patrick Sia • Built with HTML5, CSS3 & Vue.js</p>
+  </footer>
 
 </div>
 
+<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+<script src="js/app.js"></script>
 </body>
-</html> 
+</html>
